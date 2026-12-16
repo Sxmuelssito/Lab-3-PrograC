@@ -1,0 +1,37 @@
+fruta,variedad_excluida,imagenes,exactitud,pca
+manzana,Apple Red 1,656,1.0,con PCA
+manzana,Apple Red 2,656,0.7210365853658537,con PCA
+manzana,Apple Braeburn 1,656,0.9923780487804879,con PCA
+manzana,Apple Golden 1,640,0.1828125,con PCA
+platano,Banana 1,656,1.0,con PCA
+platano,Banana 2,298,1.0,con PCA
+platano,Banana 3,310,1.0,con PCA
+pera,Pear 1,656,0.7042682926829268,con PCA
+pera,Pear 2,928,0.4084051724137931,con PCA
+kiwi,Kiwi 1,622,0.9887459807073955,con PCA
+kiwi,Kiwi 2,912,0.9232456140350878,con PCA
+kiwi,Kiwi 3,620,0.6709677419354839,con PCA
+frutilla,Strawberry 1,656,0.0,con PCA
+frutilla,Strawberry 2,355,0.9943661971830986,con PCA
+frutilla,Strawberry 3,911,0.823271130625686,con PCA
+palta,Avocado 1,570,0.7017543859649122,con PCA
+palta,Avocado 2,657,0.0,con PCA
+palta,Avocado Black 1,933,1.0,con PCA
+manzana,Apple Red 1,656,1.0,sin PCA
+manzana,Apple Red 2,656,0.7286585365853658,sin PCA
+manzana,Apple Braeburn 1,656,1.0,sin PCA
+manzana,Apple Golden 1,640,0.2078125,sin PCA
+platano,Banana 1,656,1.0,sin PCA
+platano,Banana 2,298,1.0,sin PCA
+platano,Banana 3,310,1.0,sin PCA
+pera,Pear 1,656,0.6951219512195121,sin PCA
+pera,Pear 2,928,0.4267241379310345,sin PCA
+kiwi,Kiwi 1,622,0.9903536977491961,sin PCA
+kiwi,Kiwi 2,912,0.8179824561403509,sin PCA
+kiwi,Kiwi 3,620,0.6935483870967742,sin PCA
+frutilla,Strawberry 1,656,0.0,sin PCA
+frutilla,Strawberry 2,355,0.9943661971830986,sin PCA
+frutilla,Strawberry 3,911,0.8166849615806806,sin PCA
+palta,Avocado 1,570,0.3105263157894737,sin PCA
+palta,Avocado 2,657,0.0,sin PCA
+palta,Avocado Black 1,933,0.9271168274383709,sin PCA

@@ -1,0 +1,4 @@
+criterio,falsas_alarmas,desconocidos_detectados
+Error de reconstrucción (PCA de píxeles) > umbral,0.02310536044362292,0.0873015873015873
+Distancia al vecino más cercano (espacio PCA) > umbral,0.0403573629081947,0.8350970017636684
+Cualquiera de los dos (criterio final),0.06099815157116451,0.8368606701940036

@@ -1,0 +1,13 @@
+conjunto,clasificador,n_componentes,exactitud_variedades_nuevas
+color_forma,knn,5,0.5199140586128572
+color_forma,knn,10,0.6927726774772756
+color_forma,knn,20,0.7284028694274848
+color_forma,knn,30,0.6881240105989965
+color_forma,knn,sin PCA,0.7004942204841033
+color_forma,svm,5,0.4974933641845865
+color_forma,svm,10,0.6407228997098607
+color_forma,svm,20,0.6579090651887736
+color_forma,svm,30,0.6359711978843756
+color_forma,svm,sin PCA,0.6619785776238282
+pixeles,svm,50,0.5185409457206792
+todas,svm,50,0.5184439955065082
