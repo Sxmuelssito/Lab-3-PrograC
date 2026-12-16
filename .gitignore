@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 datos/frutas/
 datos/caracteristicas_*.npz
+
+# Carpeta vacía creada por error por GitHub Desktop
+Lab 3 Progra/
